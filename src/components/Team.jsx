@@ -143,7 +143,7 @@ const Team = () =>{
         email: "Sharmamahak247@gmail.com"
       }
     },
-    {
+    /*{
       name: "Vinay",
       role: "Creative Cell Lead",
       description: "Creative editor and UI/UX enthusiast, blending design with functionality.",
@@ -154,7 +154,7 @@ const Team = () =>{
         linkedin: "https://www.linkedin.com/in/vinay-singh-shekhawat-14a609350?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
         email: "vinayshekhawat2004@gmail.com"
       }
-    },
+    },*/
     {
       name: "Priyanshu",
       role: "Social Squad Lead",
@@ -180,8 +180,8 @@ const Team = () =>{
       }
     },
     
-    {
-      name: "Garvit Anand",
+   /* {
+      name: "#",
       role: "Event Crew Lead",
       description: "Event Management Lead. Bringing ideas to life by planning and organizing engaging events that run smoothly and create lasting memories.",
       image: garvit,
@@ -191,7 +191,7 @@ const Team = () =>{
         linkedin:"https://www.linkedin.com/in/garvit-anand-978a82209?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
         email: "garvit1310@gmail.com"
       }
-    },
+    },*/
     {
       name: "Nandini",
       role: "Event Crew Lead",

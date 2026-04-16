@@ -87,18 +87,18 @@ const Events = () => {
   const [selectedGallery, setSelectedGallery] = useState(null);
 
   const upcomingEvents = [
-    {
-      id: 1,
-      title: "TECHPRENEUR 2.0",
-      date: "2025-10-17",
-      time: "10:00 AM - 03:00 PM",
-      location: "Dronacharya College of Engineering",
-      attendees: 100,
+   // {
+    //  id: 1,
+    //  title: "TECHPRENEUR 2.0",
+      //date: "2025-10-17",
+    //  time: "10:00 AM - 03:00 PM",
+      //location: "Dronacharya College of Engineering",
+      //attendees: 100,
       // description: "Hands-on workshop covering fundamentals of AI and ML with practical projects using Python and TensorFlow.",
-      image: tech2,
-      type: "Hackathon",
-      registrationLink: "https://unstop.com/o/9j2EJqZ?lb=wE7mLjgs"
-    },
+      //image: tech2,
+      //type: "Hackathon",
+      //registrationLink: "https://unstop.com/o/9j2EJqZ?lb=wE7mLjgs"
+   // },
   
     // {
     //   id: 2,
@@ -127,6 +127,7 @@ const Events = () => {
   ];
 
   const pastEvents = [
+    
     {
       id: 4,
        title: "TECHPRENEUR",

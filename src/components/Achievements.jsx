@@ -55,11 +55,11 @@ const Achievements = () => {
   ];
 
   const stats = [
-    { number: "10+", label: "Active Members", icon: <Users /> },
+    { number: "15+", label: "Active Members", icon: <Users /> },
     // { number: "25+", label: "Projects Completed", icon: <Target /> },
     // { number: "15+", label: "Awards Won", icon: <Trophy /> },
     { number: "200+", label: "Students Trained", icon: <Star /> },
-    { number: "1", label: "Years of Excellence", icon: <Calendar /> },
+    { number: "2", label: "Years of Excellence", icon: <Calendar /> },
     // { number: "5", label: "Industry Partners", icon: <Award /> }
   ];
 

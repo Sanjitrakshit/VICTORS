@@ -66,11 +66,11 @@ const About = () => {
                 </div> */}
                 <div className="timeline-item">
                   <div className="timeline-year">2024</div>
-                  <div className="timeline-event">10+ Members</div>
+                  <div className="timeline-event1">14+ Members</div>
                 </div>
                 <div className="timeline-item">
                   <div className="timeline-year">2025</div>
-                  <div className="timeline-event">10+ Events Delivered</div>
+                  <div className="timeline-event">15+ Events Delivered</div>
                 </div>
                 {/* <div className="timeline-item">
                   <div className="timeline-year">2023</div>

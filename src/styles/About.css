@@ -120,6 +120,20 @@
   text-align: center;
 }
 
+.timeline-event1 {
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  font-weight: var(--font-weight-medium);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  margin: 0 var(--spacing-lg);
+  box-shadow: 0 2px 8px var(--shadow-color);
+  white-space: nowrap;
+  padding-left: 80px;
+  min-width: 80px;
+}
+
 .timeline-event {
   background: var(--bg-primary);
   color: var(--text-secondary);
@@ -130,8 +144,8 @@
   margin: 0 var(--spacing-lg);
   box-shadow: 0 2px 8px var(--shadow-color);
   white-space: nowrap;
-  padding-left: 50px;
-  min-width: 200px;
+  padding-right:80px;
+  min-width: 80px;
 }
 
 /* Mission & Vision */
