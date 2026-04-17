@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail, Sandwich } from 'lucide-react';
 import '../styles/Team.css';
 
 import yash from "../assets/yash1.jpg"
@@ -9,12 +9,17 @@ import bhavya from "../assets/bhavya.jpg"
 import priyanshu from "../assets/priyanshu.jpg"
 import riya from "../assets/riya.jpg"
 import mukund from "../assets/mukund.jpg"
-import garvit from "../assets/garvit.jpg"
+import garima1 from "../assets/garima.jpg"
+import sanya from "../assets/sanya.jpeg"
 import nandini from "../assets/nandini.png"
+import sanj from "../assets/sanj.jpg"
 import keshav from "../assets/keshav.jpg"
 import aditya from "../assets/aditya.jpg"
 import pranay from "../assets/pranay.jpg"
 import mahak from "../assets/mahak.jpg"
+import sneha from "../assets/sneha.jpg"
+import vansham from "../assets/vansham.jpg"
+import aarushi from "../assets/aarushi.jpg"
 import vinay from "../assets/vinay.jpg"
 import mentorImg from "../assets/mentor.jpg" // Add your mentor's image here
 
@@ -75,7 +80,7 @@ const Team = () =>{
       name: "Sanjit Rakshit",
       role: "Tech Lead",
       description: "As a Tech Lead, I focus on combining technical skills with teamwork and mentorship. I enjoy solving problems, guiding peers, and ensuring projects are built with quality and innovation.",
-      image: sanjit,
+      image: sanj,
       skills: ["Event Planning", "DSA" ,"Web DEV"],
       social: {
         // // github: "https://github.com/Sanjitrakshit",
@@ -108,18 +113,6 @@ const Team = () =>{
       }
     },
     {
-      name: "Riya",
-      role: "Connectors Hub Lead",
-      description: "Working to build strong partnerships with companies and startups by securing sponsorships and support for events, helping create opportunities that benefit and grow our college community.",
-      image: riya,
-      skills: ["Communication Skill", "Networking", "Community Building"],
-      social: {
-        // github: "#",
-        linkedin: "https://www.linkedin.com/in/riya-dobhal?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-        email: "riyadobhal216@gmail.com"
-      }
-    },
-    {
       name: "Bhavya",
       role: "Connectors Hub Lead",
       description: "Turning strangers into collaborators and ideas into impact.",
@@ -129,6 +122,18 @@ const Team = () =>{
         // // github: "https://github.com/Bhavya-sheoran/",
         linkedin: "https://www.linkedin.com/in/bhavya-sheoran?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
         email: "bhavyasheoran2000@gmail.com"
+      }
+    },
+    {
+      name: "Vansham Bhatia",
+      role: "Connectors Hub Volunteer",
+      description: "Working to build strong partnerships with companies and startups by securing sponsorships and support for events, helping create opportunities that benefit and grow our college community.",
+      image: vansham,
+      skills: ["Communication Skill", "Networking", "Community Building"],
+      social: {
+        // github: "#",
+        linkedin: "https://www.linkedin.com/in/vansham-bhatia-465034347",
+        email: "vanshambhatia681@gmail.com"
       }
     },
         {
@@ -143,18 +148,18 @@ const Team = () =>{
         email: "Sharmamahak247@gmail.com"
       }
     },
-    /*{
-      name: "Vinay",
-      role: "Creative Cell Lead",
-      description: "Creative editor and UI/UX enthusiast, blending design with functionality.",
-      image: vinay,
-      skills: ["Creative Thinking", "UI/UX", "Team Coordination"],
+    {
+      name: "Sneha",
+      role: "Creative Cell Volunteer",
+      description: "Driven by creativity and attention to detail, I contribute to the Creative Cell by designing intuitive user experiences and compelling visuals.",
+      image: sneha,
+      skills: ["UI/UX" , "Creative Direction" , "Team Coordination "],
       social: {
         // github: "#",
-        linkedin: "https://www.linkedin.com/in/vinay-singh-shekhawat-14a609350?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-        email: "vinayshekhawat2004@gmail.com"
+        linkedin: "https://www.linkedin.com/in/snehasde?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        email: "snehak.hq@gmail.com"
       }
-    },*/
+    },
     {
       name: "Priyanshu",
       role: "Social Squad Lead",
@@ -170,7 +175,7 @@ const Team = () =>{
     {
       name: "Mukund",
       role: "Social Squad Lead",
-      description: "Overseeing collaborative projects and ensuring smooth execution. Connecting members with exciting opportunities.",
+      description: "Driven to connect people, spread awareness, and spark conversations.",
       image: mukund,
       skills: ["Social Media", "UI", "UX"],
       social: {
@@ -180,18 +185,30 @@ const Team = () =>{
       }
     },
     
-   /* {
-      name: "#",
-      role: "Event Crew Lead",
-      description: "Event Management Lead. Bringing ideas to life by planning and organizing engaging events that run smoothly and create lasting memories.",
-      image: garvit,
-      skills: ["Planning", "Communication", "Team Coordination"],
+    {
+      name: "Garima Ahuja",
+      role: "Social squad volunteer",
+      description: "Driven to connect people, spread awareness, and spark conversations.",
+      image: garima1,
+      skills: ["Social media ","Ui & Ux","Creative"],
       social: {
         // github: "#",
-        linkedin:"https://www.linkedin.com/in/garvit-anand-978a82209?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-        email: "garvit1310@gmail.com"
+        linkedin:"https://www.linkedin.com/in/garima-ahuja041006?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        email: "garimaa410@gmail.com"
       }
-    },*/
+    },
+    {
+      name: "Aarushi Bisht",
+      role: "Social Squad Volunteer",
+      description: "Passionate about creating engaging content and foster a collaborative tech driven community.",
+      image: aarushi,
+      skills: ["Content Creation","Communication skills" , "Community engagement"],
+      social: {
+        // github: "#",
+        linkedin: "https://www.linkedin.com/in/aarushi-bisht-6893b0382?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        email: "Aarushibisht2510@gmail.com"
+      }
+    },
     {
       name: "Nandini",
       role: "Event Crew Lead",
@@ -202,6 +219,18 @@ const Team = () =>{
         // // // github: "https://github.com/nandini06483",
         linkedin: "https://www.linkedin.com/in/nandini-23650b335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
         email: "nandini3306@gmail.com"
+      }
+    },
+    {
+      name: "Sanya Pruthi",
+      role: "Event Crew Volunteer",
+      description: "A curious learner who is always eager to grow and improve.",
+      image: sanya,
+      skills: ["Event coordination","Communication", "Teamwork"],
+      social: {
+        // github: "#",
+        linkedin:"https://www.linkedin.com/in/sanya-pruthi-bb3976324",
+        email: "sanyapruthi150706@gmail.com"
       }
     }
   ];
